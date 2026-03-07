@@ -1,5 +1,5 @@
 .item {
-    background-color: rgb(255, 255, 255, 0.6);
+    background-color: white;
     padding: 15px;
     margin-bottom: 15px;
     border: transparent;
@@ -9,7 +9,6 @@
 
     &:hover {
         box-shadow: 0 0 1em #aaa;
-        background-color: rgb(255, 255, 255, 0.9);
     }
 
     &.completed {
