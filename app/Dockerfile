@@ -2,8 +2,10 @@ FROM node:22-alpine3.22
 
 WORKDIR /app
 
-COPY . .
+COPY package.json yarn.lock ./
 
 RUN yarn install --production
+
+COPY . .
 
 CMD [ "node", "./src/index.js" ]
